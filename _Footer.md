@@ -1,1 +1,1 @@
-&copy 2015 Centori Star Studios
+Copyright 2015 Centori Star Studios
